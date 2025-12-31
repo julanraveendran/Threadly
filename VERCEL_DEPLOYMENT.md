@@ -56,3 +56,9 @@ If you see errors in Vercel logs:
 - Verify the redirect URI in Notion matches your Vercel URL
 - Check Vercel function logs for detailed error messages
 
+
+
+
+
+
+

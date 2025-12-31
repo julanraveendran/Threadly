@@ -5,11 +5,11 @@ import './globals.css'
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'Free Notion Invoice Generator | PaidInBlocks',
-  description: 'The fastest way for freelancers to turn Notion pages into professional invoices.',
+  title: 'Threadly - Get hundreds of customers from Reddit On Autopilot',
+  description: 'Just describe your product, and Threadly will find you customers on Reddit 24/7, helping you reply and convert them.',
   openGraph: {
-    title: 'Free Notion Invoice Generator | PaidInBlocks',
-    description: 'The fastest way for freelancers to turn Notion pages into professional invoices.',
+    title: 'Threadly - Reddit Marketing Tool',
+    description: 'Get hundreds of customers from Reddit On Autopilot',
     type: 'website',
   },
 }
@@ -20,7 +20,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
       <body className={inter.className}>{children}</body>
     </html>
   )
